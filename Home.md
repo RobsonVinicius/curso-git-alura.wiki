@@ -33,6 +33,10 @@ Criando branches
 * git branch dev
 * git checkout -b dev
 
+***
+Visualizando modificações mais especificadamente
+
+* git diff hash..hash (235c378..263cef7)
 Voltando para a branch principal
 
 * git checkout master
