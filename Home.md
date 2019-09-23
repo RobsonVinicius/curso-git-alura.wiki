@@ -27,6 +27,21 @@ Adicionar repositório remoto
 * git remote 
 * git remote -v
 
+***
+Criando branches
+
+* git branch header
+* git checkout -b header
+
+Voltando para a branch principal
+
+* git checkout master
+*** 
+Juntando alterações na branch principal
+* git checkout master
+* git merge header (nome da branch de desenvolvimento)
+
+
 
 
 
