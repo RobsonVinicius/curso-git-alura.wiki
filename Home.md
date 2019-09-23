@@ -25,6 +25,7 @@ email@nome.com
 Adicionar repositório remoto
 * git remote add local caminho/repo
 * git remote 
+* git remote -v
 
 
 
