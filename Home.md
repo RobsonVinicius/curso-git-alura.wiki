@@ -1,0 +1,20 @@
+Comandos Básicos Git:
+
+git config --local user.name nome
+git config --global user.email. email@nome.com
+
+git config user.nome
+robson
+
+git config user.email
+email@nome.com
+
+git add .
+git commit -m 'Mensagem descritivas'
+git push 
+
+git log
+git log --oneline
+git log -p
+
+
