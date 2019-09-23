@@ -46,5 +46,11 @@ Unindo alterações e commits no branch principal
 * git checkout master
 * git rebase dev (nome da branch de desenvolvimento) 
 
+***
+Guardando para depois
+* git stash
+Pegando o stash 
+* git stash pop
+
 
 
