@@ -49,6 +49,7 @@ Unindo alterações e commits no branch principal
 ***
 Guardando para depois
 * git stash
+
 Pegando o stash 
 * git stash pop
 
