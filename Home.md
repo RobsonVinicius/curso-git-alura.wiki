@@ -30,8 +30,8 @@ Adicionar repositório remoto
 ***
 Criando branches
 
-* git branch header
-* git checkout -b header
+* git branch dev
+* git checkout -b dev
 
 Voltando para a branch principal
 
@@ -39,9 +39,12 @@ Voltando para a branch principal
 *** 
 Juntando alterações na branch principal
 * git checkout master
-* git merge header (nome da branch de desenvolvimento)
+* git merge dev (nome da branch de desenvolvimento)
 
-
+*** R
+Unindo alterações e commits no branch principal
+* git checkout master
+* git rebase dev (nome da branch de desenvolvimento) 
 
 
 
